@@ -1,11 +1,3 @@
-# INSTRUCTIONS:
-# 1. Open a "Terminal" by: View --> Terminal OR just the "Terminal" through the hamburger menu
-# 2. run in terminal with: streamlit run app.py
-# 3. click the "Open in Browser" link that pops up OR click on "Ports" and copy the URL
-# 4. Open a Simple Browswer with View --> Command Palette --> Simple Browser: Show
-# 5. use the URL from prior steps as intput into this simple browser
-
-
 import streamlit as st
 import altair as alt
 from vega_datasets import data
@@ -22,7 +14,6 @@ scale = alt.Scale(
 )
 color = alt.Color("weather:N", scale=scale)
 
-# We create two selections:
 # - a brush that is active on the top panel
 # - a multi-click that is active on the bottom panel
 brush = alt.selection_interval(encodings=["x"])
